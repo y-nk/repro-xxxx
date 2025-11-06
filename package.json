@@ -1,0 +1,6 @@
+{
+  "name": "@test/monorepo",
+  "type": "module",
+  "version": "1.0.0",
+  "packageManager": "pnpm@10.13.1"
+}

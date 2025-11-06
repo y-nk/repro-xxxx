@@ -1,0 +1,17 @@
+{
+  "name": "@test/app",
+  "type": "module",
+  "version": "1.0.0",
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@test/emails": "workspace:*"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react-swc": "^4.2.1",
+    "vite": "catalog:",
+    "vite-plugin-node": "catalog:",
+    "vite-tsconfig-paths": "catalog:"
+  }
+}
